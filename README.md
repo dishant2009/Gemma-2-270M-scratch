@@ -293,13 +293,13 @@ Tune `emb_dim`, `n_layers`, `n_heads`, `head_dim` to land near your target, arou
 
 - The training data pipeline borrows the idea of writing token ids to `*.bin` files from the nanoGPT examples.
 - Design choices are inspired by the Gemma family and other modern SLMs that mix local and global attention with GQA.
-- Credits noted in the source file header.
+- Credits to Vizuara AI Labs for helping me go ahead with the project.
 
 ---
 
 ## License
 
-MIT, unless your organization needs something different. Add a LICENSE file and update this line if required.
+Licensed under the MIT License.
 
 ---
 
