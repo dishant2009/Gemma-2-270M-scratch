@@ -1,5 +1,4 @@
-
-# Gemma 3 (≈270M) From Scratch
+# Gemma 3 (≈270M) From Scratch
 
 Small Language Model in pure PyTorch. From tokens to logits, no magic boxes. This repo walks you through data prep, architecture, training, and inference.
 
@@ -37,11 +36,11 @@ flowchart LR
   X[Input] --> N1[RMSNorm]
   N1 --> ATT[Grouped Query Attention]
   ATT --> P1[RMSNorm]
-  P1 --> SUM1[Add & Residual]
+  P1 --> SUM1[Add and Residual]
   SUM1 --> N2[RMSNorm]
-  N2 --> FF[Gated FFN\nGELU(xW1) ⊙ xW2 -> W3]
+  N2 --> FF["Gated FFN: GELU(xW1) x xW2 -> W3"]
   FF --> P2[RMSNorm]
-  P2 --> SUM2[Add & Residual]
+  P2 --> SUM2[Add and Residual]
 ```
 
 **Attention flavor**
